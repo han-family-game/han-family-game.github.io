@@ -1,0 +1,1 @@
+const u=(t,n)=>{const a=t.__vccOpts||t;for(const[c,l]of n)a[c]=l;return a};let e=[],o=[];function s(t){o=o.filter(n=>n!==t)}function i(t){s(t),o.push(t)}function r(t){s(t),o.length===0&&e.length!==0&&(e[e.length-1](),e=[])}function F(t){o.length===0?t():e.push(t)}function f(t){e=e.filter(n=>n!==t)}export{u as _,F as a,r as b,i as c,f as r};
